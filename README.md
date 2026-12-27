@@ -54,7 +54,7 @@ A Python-based tool for analyzing hardware test logs, detecting failure patterns
 ├── Dockerfile
 ├── docker-compose.yml
 ├── requirements.txt
-├── .env
+├── .env.example
 └── README.md
 ```
 
@@ -68,7 +68,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 # Set your OpenAI API key (required for LLM root-cause analysis)
-echo 'OPENAI_API_KEY=sk-...' > .env
+cp .env.example .env
 ```
 
 ### Option 2: Docker
