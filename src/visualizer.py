@@ -27,7 +27,7 @@ def generate_cluster_report(
     labels = df[label_col].values
 
     unique_labels = sorted(set(labels))
-    cmap = plt.cm.get_cmap("tab10", len(unique_labels))
+    cmap = plt.get_cmap("tab10", len(unique_labels))
     for lbl in unique_labels:
         mask = labels == lbl
         ax_left.scatter(
